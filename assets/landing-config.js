@@ -16,7 +16,7 @@
  */
 window.SA_CONFIG = {
   gtmId: "",
-  ga4Id: "",
+  ga4Id: "G-Y0L27MEWLC",
   adsId: "AW-843847275",
   adsLeadLabel: "JCscCNXal8UdEOussJID",
   calendlyUrl: "",
