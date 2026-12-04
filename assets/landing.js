@@ -13,7 +13,11 @@
   function get(kind, k) { var s = store(kind); try { return s ? s.getItem(k) : null; } catch (e) { return null; } }
   function set(kind, k, v) { var s = store(kind); try { if (s) s.setItem(k, v); } catch (e) {} }
   function del(kind, k) { var s = store(kind); try { if (s) s.removeItem(k); } catch (e) {} }
-  function push(event, params) { var o = { event: event }; for (var k in params || {}) o[k] = params[k]; w.dataLayer.push(o); }
+  function push(event, params) {
+    var o = { event: event }; for (var k in params || {}) o[k] = params[k];
+    w.dataLayer.push(o);                               // Tag Manager reads these
+    if (!C.gtmId && C.ga4Id) gtag("event", event, params || {});  // direct GA4 needs gtag events
+  }
 
   /* ---------- consent: nothing loads until the visitor accepts ---------- */
   gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",

@@ -17,8 +17,8 @@
 window.SA_CONFIG = {
   gtmId: "",
   ga4Id: "",
-  adsId: "",
-  adsLeadLabel: "",
+  adsId: "AW-843847275",
+  adsLeadLabel: "JCscCNXal8UdEOussJID",
   calendlyUrl: "",
   leadApi: "https://9r19fvd1ok.execute-api.us-east-2.amazonaws.com/v1/lead"
 };
