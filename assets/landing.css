@@ -45,6 +45,7 @@ section+section{margin-top:0}
 ul.ticks.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:28px;margin-top:22px}
 .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:none}
 .steps li{border-top:2px solid var(--line);padding-top:16px}
+.lp ol.steps li::before{content:none}  /* site.css numbers these too; keep only ours */
 .steps .n{display:block;font:600 13px/1 var(--mono);color:var(--amber);letter-spacing:.12em;margin-bottom:12px}
 .steps h3{font-size:18px}
 .steps p{margin:0;color:var(--dim);font-size:15.5px}
